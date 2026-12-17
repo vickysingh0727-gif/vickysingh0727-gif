@@ -14,7 +14,7 @@
 > 🛵 **Built** LPU Express, a hostel delivery app with live tracking<br>
 > 🌾 **Created** Khet Set Go to learn full-stack development<br>
 > 🌱 **Learning** the MERN stack<br>
-> 🔐 **Interested in** Cyber Security<br>
+> 🔐 **Interested in** Full-Stack Web Development<br>
 > ⚡ **Motto:** Learn, build, repeat
 
 ## 🛠️ Skills
