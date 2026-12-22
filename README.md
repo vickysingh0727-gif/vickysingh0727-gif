@@ -72,7 +72,9 @@
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vickysingh0727-gif&layout=compact&bg_color=161616&title_color=F58220&text_color=FFFFFF&border_color=F58220)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=vickysingh0727-gif&background=161616&border=F58220&stroke=F58220&ring=F58220&fire=F58220&currStreakLabel=F58220&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF)
+## 🐍 Contribution Snake
 
+![Snake Animation](https://raw.githubusercontent.com/vickysingh0727-gif/vickysingh0727-gif/output/github-snake.svg)
 ⭐ Thanks for visiting my profile!
 
 </div>
