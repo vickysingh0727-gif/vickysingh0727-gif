@@ -49,7 +49,20 @@
 </td>
 </tr>
 </table>
+## 🧩 LeetCode & Problem Solving
 
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-F58220?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vickysingh0727/)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/vickysingh0727?theme=dark&font=Fira%20Code&ext=heatmap)
+
+</div>
+
+- Practicing Data Structures and Algorithms
+- Solving coding problems using JavaScript
+- Improving logical thinking and problem-solving skills
+- Learning algorithm optimization
 ## 📊 GitHub Stats
 
 <div align="center">
